@@ -1,0 +1,14 @@
+{
+  "max_context_window": 131072,
+  "max_tokens": 8192,
+  "temperature": 1.0,
+  "enable_thinking": false,
+  "qwen4_ple_ssd_offload": true,
+  "dflash_enabled": true,
+  "dflash_draft_model": "Qwen4-35B-A3B-Dflash2",
+  "dflash_draft_quant_enabled": true,
+  "dflash_draft_quant_weight_bits": 4,
+  "dflash_draft_quant_group_size": 64,
+  "dflash_verify_mode": "adaptive",
+  "lora_adapter": "__PI_LORA_DIR__"
+}

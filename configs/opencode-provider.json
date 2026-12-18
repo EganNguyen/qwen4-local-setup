@@ -1,0 +1,27 @@
+{
+  "omlx_local": {
+    "name": "oMLX (local)",
+    "npm": "@ai-sdk/openai-compatible",
+    "options": {
+      "baseURL": "http://127.0.0.1:8000/v1",
+      "apiKey": "sk-local"
+    },
+    "models": {
+      "Qwen4-35B-A3B-4bit": {
+        "name": "Qwen4 35B A3B + Pi-LoRA (local)",
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true,
+        "modalities": {
+          "input": ["text", "image"],
+          "output": ["text"]
+        },
+        "limit": {
+          "context": 131072,
+          "input": 131072,
+          "output": 8192
+        }
+      }
+    }
+  }
+}

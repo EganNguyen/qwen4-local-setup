@@ -1,0 +1,5 @@
+{
+  "defaultProvider": "omlx_local",
+  "defaultModel": "Qwen4-35B-A3B-4bit",
+  "defaultThinkingLevel": "off"
+}
